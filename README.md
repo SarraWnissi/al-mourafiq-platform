@@ -87,7 +87,7 @@ La plateforme couvre officiellement les **13 niveaux du système éducatif tunis
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./01-conx.png" alt="Page de connexion Al-Mourafiq" width="100%" />
+      <img src="./conx.png" alt="Page de connexion Al-Mourafiq" width="100%" />
       <br />
       <b>🔐 Page de connexion bilingue (FR / AR)</b>
       <br />
