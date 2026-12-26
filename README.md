@@ -80,6 +80,44 @@ La plateforme couvre officiellement les **13 niveaux du système éducatif tunis
 </table>
 
 ---
+---
+
+## 📸 Aperçu de l’interface
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./01-conx.png" alt="Page de connexion Al-Mourafiq" width="100%" />
+      <br />
+      <b>🔐 Page de connexion bilingue (FR / AR)</b>
+      <br />
+      <sub>Connexion sécurisée Enseignant / Parent, Accès Élève par Code + PIN et animations modernes.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./suivi.png" alt="Poste de travail Enseignant Al-Mourafiq" width="100%" />
+      <br />
+      <b>👩‍🏫 Poste de travail Enseignant</b>
+      <br />
+      <sub>Suivi pédagogique, diagnostic IA, gestion des matières et contact WhatsApp (+216).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assistance ia.png" alt="Assistant IA Tunisien RAG" width="100%" />
+      <br />
+      <b>🤖 Assistant IA Tunisien & RAG (pgvector)</b>
+      <br />
+      <sub>Indexation des PDF/examens, génération de résumés et devoirs conformes au programme (T1/T2/T3).</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./histo.png" alt="Historique des séances" width="100%" />
+      <br />
+      <b>🗂️ Historique & Traçabilité des séances</b>
+      <br />
+      <sub>Suivi complet des activités IA, indices élèves et validations enseignant par élève.</sub>
+    </td>
+  </tr>
+</table>
 
 ## ⚙️ Paragraphe technique & Architecture
 
